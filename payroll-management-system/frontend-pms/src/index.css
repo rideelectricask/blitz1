@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme {
+
+}
+
+@source "../node_modules/@material-tailwind/react/**/*.{js,ts,jsx,tsx}";
+@source "../node_modules/@heroui/react/**/*.{js,ts,jsx,tsx}";
+
+html,
+body,
+#root {
+height: 100%;
+}
+
+table {
+border-spacing: 0;
+border-collapse: separate;
+}
+
+table th,
+table td {
+border: none !important;
+}
+
+.table-borderless {
+border: none;
+}
+
+.table-borderless th,
+.table-borderless td {
+border: none !important;
+border-top: none !important;
+border-bottom: none !important;
+border-left: none !important;
+border-right: none !important;
+}

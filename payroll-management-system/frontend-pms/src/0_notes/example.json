@@ -1,0 +1,58 @@
+{
+    "result": true,
+    "data": {
+        "total_records": 8314,
+        "current_page": 1,
+        "total_pages": 84,
+        "records_on_page": 100,
+        "driver_account_state_counts": {
+            "total": 8314,
+            "total_active": 3398,
+            "total_registered": 3381,
+            "total_unregistered": 1499,
+            "total_inactive": 26,
+            "total_banned": 10
+        },
+        "driver_list_response": [
+            {
+                "drivers": {
+                    "id": 8476,
+                    "created_at": "2025-11-27T03:47:32Z",
+                    "updated_at": "2025-11-27T03:47:45Z",
+                    "name": "Faizin Andriansah ",
+                    "phone_prefix": "+62",
+                    "phone_number": "881026300525",
+                    "city_id": 18,
+                    "city_name": "Kota Surabaya",
+                    "account_state_id": 2,
+                    "account_state": {
+                        "id": 2,
+                        "created_at": "2024-06-10T08:53:30Z",
+                        "updated_at": "2024-06-10T08:53:30Z",
+                        "status": "registered"
+                    },
+                    "otp": "215251",
+                    "reason": "",
+                    "token": "eBnxKJIDTgGHWQP0Qt7c-K:APA91bHB6JCREaOCoxX0twHrV_eEXyqEMmpnIsjfAUSX4TO9b3mpT2JYh7z43pUC0YxD9RwgDh0iOObJTqVRHc-mYYnwHstnKITAxKnbKtMNQNpKgrbA2u0",
+                    "android_version": "",
+                    "app_version": "",
+                    "app_version_name": "",
+                    "app_android_version": "",
+                    "attendance_status": "",
+                    "last_active": null,
+                    "gps_status": false,
+                    "gps_status_uat": null,
+                    "gps_spoof_status": false,
+                    "gps_spoof_status_uat": null,
+                    "device_integrity_status": false,
+                    "user_id": 8560,
+                    "bank_info_provided": false
+                },
+                "hubs": "",
+                "businesses": "",
+                "registered_at": "2025-11-27T03:47:43Z",
+                "bank_info_provided": false
+            }
+        ]
+    }
+}
